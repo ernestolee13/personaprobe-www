@@ -1,17 +1,17 @@
 # personaprobe
 
-**Validate product concepts in 30 minutes on a synthetic persona panel aligned to Korean demographics.**
+Validate product concepts in 30 minutes on a synthetic persona panel aligned to Korean demographics.
 
-🔗 **Live app → https://personaprobe.vibestash.app**
+Live app: https://personaprobe.vibestash.app
 
-personaprobe is an AI user-research workspace. Instead of waiting weeks for surveys, test your copy, features, and pricing against a panel of **synthetic personas grounded in Korean census data (KOSIS)** — and iterate in minutes.
+personaprobe is an AI user-research workspace. Instead of waiting weeks for surveys, test your copy, features, and pricing against synthetic personas grounded in Korean census data (KOSIS), and iterate in minutes.
 
 ## What it does
-- Concept / copy / pricing A/B triage before spending research budget
+- Concept, copy, and pricing triage before spending research budget
 - Synthetic persona panel aligned to Korean demographic joint distributions
-- Directional user signal in ~30 minutes, not weeks
+- Directional user signal in about 30 minutes, not weeks
 
 ## Who it's for
-Early-stage startup PMs and marketers who need fast, cheap user-research signal.
+Early-stage startup PMs and marketers who need fast, low-cost user-research signal.
 
-→ Try it: https://personaprobe.vibestash.app
+Try it: https://personaprobe.vibestash.app
